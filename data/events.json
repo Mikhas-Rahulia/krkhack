@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T01:17:46+00:00",
+ "generated": "2026-12-16T16:02:19+00:00",
  "events": [
   {
    "title": "AlgoBharat Regional Hackathons",
@@ -260,7 +260,8 @@
    "series": null,
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
-   "id": "ml-empowerment-build-challenge-4-0-250k-in-prize-2026-11-c25a"
+   "id": "ml-empowerment-build-challenge-4-0-250k-in-prize-2026-11-c25a",
+   "stale": true
   },
   {
    "title": "GenHacks",
@@ -604,6 +605,34 @@
    "id": "build-with-ai-pico-space-program-2026-11-f177"
   },
   {
+   "title": "Creators AI Winter Challenge",
+   "url": "https://creators-ai-winter-challenge.devpost.com/",
+   "start": "2026-11-19",
+   "end": "2026-12-17",
+   "all_day": true,
+   "precision": "day",
+   "location": "Online",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Enterprise, Fintech, Productivity · Prize: $ 0",
+   "audience": "open",
+   "sources": [
+    "devpost"
+   ],
+   "links": [
+    {
+     "source": "devpost",
+     "url": "https://creators-ai-winter-challenge.devpost.com/"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "id": "creators-ai-winter-challenge-2026-11-b9f3"
+  },
+  {
    "title": "Homingo Hack Days",
    "url": "https://dev.events/conferences/homingo-hack-days-uwsxrl8e",
    "start": "2026-11-21T01:00",
@@ -910,6 +939,34 @@
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-16",
    "id": "zyrelyx-global-ai-hackathon-2026-12-3ff7"
+  },
+  {
+   "title": "Dev Winter of Creativity",
+   "url": "https://devwoc.devpost.com/",
+   "start": "2026-12-02",
+   "end": "2026-12-17",
+   "all_day": true,
+   "precision": "day",
+   "location": "Online",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Enterprise, Low/No Code, Productivity · Prize: $ 0",
+   "audience": "open",
+   "sources": [
+    "devpost"
+   ],
+   "links": [
+    {
+     "source": "devpost",
+     "url": "https://devwoc.devpost.com/"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "id": "dev-winter-of-creativity-2026-12-0e88"
   },
   {
    "title": "AGENTRA 2K26",
@@ -1535,6 +1592,34 @@
    "stale": true
   },
   {
+   "title": "AI-Agentathon",
+   "url": "https://ai-agentathon-32407.devpost.com/",
+   "start": "2026-12-16",
+   "end": "2027-01-18",
+   "all_day": true,
+   "precision": "day",
+   "location": "Online",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Machine Learning/AI · Prize: $ 375",
+   "audience": "open",
+   "sources": [
+    "devpost"
+   ],
+   "links": [
+    {
+     "source": "devpost",
+     "url": "https://ai-agentathon-32407.devpost.com/"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "id": "ai-agentathon-2026-12-af94"
+  },
+  {
    "title": "OVO Hack 48",
    "url": "https://ovo-hack-48.devpost.com/",
    "start": "2026-12-18",
@@ -1798,7 +1883,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "Beginner Friendly, Machine Learning/AI, Open Ended · Prize: $ 16,000",
+   "summary": "Beginner Friendly, Machine Learning/AI, Open Ended · Prize: $ 19,600",
    "audience": "open",
    "sources": [
     "devpost"
@@ -1826,7 +1911,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "Machine Learning/AI, Open Ended, Voice skills · Prize: ₹ 0",
+   "summary": "Machine Learning/AI, Open Ended, Beginner Friendly · Prize: ₹ 0",
    "audience": "open",
    "sources": [
     "devpost"
@@ -2100,6 +2185,34 @@
    "first_seen": "2026-11-18",
    "last_seen": "2026-12-16",
    "id": "csaic-hack-ai-thon-2027-01-e689"
+  },
+  {
+   "title": "LyfeHacks 2027",
+   "url": "https://lyfehacks.devpost.com/",
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "all_day": true,
+   "precision": "day",
+   "location": "Online",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Beginner Friendly, Design, Lifehacks · Prize: $ 0",
+   "audience": "open",
+   "sources": [
+    "devpost"
+   ],
+   "links": [
+    {
+     "source": "devpost",
+     "url": "https://lyfehacks.devpost.com/"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "id": "lyfehacks-2027-2027-01-dc79"
   },
   {
    "title": "checkpoint 1 — games for good",
