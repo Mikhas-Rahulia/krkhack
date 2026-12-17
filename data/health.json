@@ -33,7 +33,7 @@
     173,
     173
    ],
-   "bad_streak": 66,
+   "bad_streak": 67,
    "raw": 173,
    "kept": 1,
    "error": null,
@@ -42,16 +42,15 @@
     "/wyszukiwarka/?fraza=hackathon: GET https://crossweb.pl/wyszukiwarka/?fraza=hackathon: HTTP Error 403: ",
     "/wyszukiwarka/?fraza=hakaton: GET https://crossweb.pl/wyszukiwarka/?fraza=hakaton: HTTP Error 403: "
    ],
-   "secs": 33.3,
+   "secs": 32.8,
    "median": 173.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
    "last_ok": "2026-10-10T11:13:46+00:00",
    "status": "degraded",
    "flag": "Crossweb is blocked from the cloud and the snapshot is 75 days old - add the free TAVILY_API_KEY secret (discovery then reads Crossweb via Tavily) or run scripts/local_refresh.ps1"
   },
   "devpost": {
    "history": [
-    73,
     75,
     79,
     79,
@@ -80,23 +79,23 @@
     86,
     82,
     81,
-    83
+    83,
+    81
    ],
    "bad_streak": 0,
-   "raw": 83,
-   "kept": 82,
+   "raw": 81,
+   "kept": 80,
    "error": null,
    "warnings": [],
-   "secs": 1.7,
-   "median": 89.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "secs": 1.6,
+   "median": 88.0,
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
   "luma": {
    "history": [
-    331,
     330,
     330,
     331,
@@ -125,17 +124,18 @@
     308,
     304,
     305,
-    307
+    307,
+    308
    ],
    "bad_streak": 0,
-   "raw": 307,
+   "raw": 308,
    "kept": 2,
    "error": null,
    "warnings": [],
-   "secs": 2.8,
-   "median": 309.5,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "secs": 3.0,
+   "median": 309.0,
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
@@ -177,16 +177,15 @@
    "kept": 0,
    "error": null,
    "warnings": [],
-   "secs": 0.3,
+   "secs": 0.2,
    "median": 72.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
   "devfolio": {
    "history": [
-    20,
     21,
     21,
     21,
@@ -215,17 +214,18 @@
     21,
     22,
     24,
-    25
+    25,
+    26
    ],
    "bad_streak": 0,
-   "raw": 25,
+   "raw": 26,
    "kept": 0,
    "error": null,
    "warnings": [],
    "secs": 2.2,
    "median": 22.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
@@ -267,16 +267,15 @@
    "kept": 0,
    "error": null,
    "warnings": [],
-   "secs": 0.7,
+   "secs": 0.9,
    "median": 68.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
   "ctftime": {
    "history": [
-    27,
     29,
     29,
     29,
@@ -305,6 +304,7 @@
     20,
     23,
     23,
+    25,
     25
    ],
    "bad_streak": 0,
@@ -312,16 +312,15 @@
    "kept": 0,
    "error": null,
    "warnings": [],
-   "secs": 0.5,
-   "median": 24.5,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "secs": 0.6,
+   "median": 25.0,
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
   "ics": {
    "history": [
-    10,
     11,
     11,
     11,
@@ -346,6 +345,7 @@
     9,
     9,
     8,
+    7,
     7,
     7,
     7,
@@ -357,16 +357,15 @@
    "kept": 6,
    "error": null,
    "warnings": [],
-   "secs": 1.4,
-   "median": 8.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "secs": 1.0,
+   "median": 7.5,
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
   "pages": {
    "history": [
-    61,
     61,
     59,
     59,
@@ -395,17 +394,18 @@
     55,
     55,
     58,
-    58
+    58,
+    60
    ],
    "bad_streak": 0,
-   "raw": 58,
-   "kept": 14,
+   "raw": 60,
+   "kept": 16,
    "error": null,
    "warnings": [],
-   "secs": 2.1,
+   "secs": 1.9,
    "median": 55.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
@@ -449,8 +449,8 @@
    "warnings": [],
    "secs": 0.0,
    "median": 7.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
@@ -497,8 +497,8 @@
    ],
    "secs": 0,
    "median": 0.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
-   "last_ok": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
+   "last_ok": "2026-12-17T11:44:36+00:00",
    "status": "ok",
    "flag": ""
   },
@@ -535,7 +535,7 @@
     0,
     0
    ],
-   "bad_streak": 80,
+   "bad_streak": 81,
    "raw": 0,
    "kept": 0,
    "error": null,
@@ -546,11 +546,11 @@
    ],
    "secs": 0,
    "median": 0.0,
-   "last_run": "2026-12-16T16:02:19+00:00",
+   "last_run": "2026-12-17T11:44:36+00:00",
    "last_ok": "2026-10-02T23:59:18+00:00",
    "status": "degraded",
    "flag": "web search returns nothing from this network (DuckDuckGo blocks datacenter IPs) - add the free TAVILY_API_KEY repo secret to enable discovery"
   }
  },
- "generated": "2026-12-16T16:02:19+00:00"
+ "generated": "2026-12-17T11:44:36+00:00"
 }

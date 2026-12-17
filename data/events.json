@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:02:19+00:00",
+ "generated": "2026-12-17T11:44:36+00:00",
  "events": [
   {
    "title": "AlgoBharat Regional Hackathons",
@@ -26,7 +26,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "algobharat-regional-hackathons-2026-06-08c3"
   },
   {
@@ -58,7 +58,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "code-for-humanity-2026-07-6442"
   },
   {
@@ -86,7 +86,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "syntax-summit-2026-07-d719"
   },
   {
@@ -114,7 +114,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "innovart-2027-art-and-technology-hack-day-2026-08-9e45"
   },
   {
@@ -142,7 +142,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "cortensor-hackathon-5-2026-10-cb63"
   },
   {
@@ -170,7 +170,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "accessed-hacks-2026-10-5002"
   },
   {
@@ -203,7 +203,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "arbiter-hacks-v1-2026-10-4ef5"
   },
   {
@@ -231,37 +231,8 @@
    ],
    "series": null,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "codegeist-2026-build-with-context-ship-with-conf-2026-10-2f8c"
-  },
-  {
-   "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-   "url": "https://ml-build-challenge-4.devpost.com/",
-   "start": "2026-11-01",
-   "end": "2026-12-16",
-   "all_day": true,
-   "precision": "day",
-   "location": "Online",
-   "tier": "online",
-   "online": true,
-   "kind": "hackathon",
-   "status": "confirmed",
-   "summary": "Beginner Friendly, Machine Learning/AI, Social Good · Prize: $ 0",
-   "audience": "open",
-   "sources": [
-    "devpost"
-   ],
-   "links": [
-    {
-     "source": "devpost",
-     "url": "https://ml-build-challenge-4.devpost.com/"
-    }
-   ],
-   "series": null,
-   "first_seen": "2026-11-01",
-   "last_seen": "2026-12-16",
-   "id": "ml-empowerment-build-challenge-4-0-250k-in-prize-2026-11-c25a",
-   "stale": true
   },
   {
    "title": "GenHacks",
@@ -293,7 +264,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "genhacks-2026-11-c9ea"
   },
   {
@@ -321,7 +292,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hackout-2027-2026-11-26c5"
   },
   {
@@ -349,7 +320,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ai-agents-for-founders-challenge-hetic-2026-2026-11-7ecf"
   },
   {
@@ -377,7 +348,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "phystech-2027-physical-activity-and-technology-h-2026-11-889a"
   },
   {
@@ -405,7 +376,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "inceptrix-3-0-2026-11-8c76"
   },
   {
@@ -433,7 +404,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "slay-hacks-2026-11-5282"
   },
   {
@@ -461,7 +432,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "open-agentic-web-challenge-2026-11-8ae1"
   },
   {
@@ -489,7 +460,7 @@
    ],
    "series": "growup",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "growup-hackathon-2026-2026-11-d518"
   },
   {
@@ -517,7 +488,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "teens-in-ai-global-challenge-2027-2026-11-efc1"
   },
   {
@@ -545,7 +516,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "unihacks-2026-11-928e"
   },
   {
@@ -573,7 +544,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "cloud9-x-jetbrains-sky-s-the-limit-hackathon-202-2026-11-cc7f"
   },
   {
@@ -588,7 +559,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "AR/VR, Machine Learning/AI, Web · Prize: $ 51,000",
+   "summary": "AR/VR, Machine Learning/AI, Web · Prize: $ 65,000",
    "audience": "open",
    "sources": [
     "devpost"
@@ -601,7 +572,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "build-with-ai-pico-space-program-2026-11-f177"
   },
   {
@@ -629,7 +600,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "creators-ai-winter-challenge-2026-11-b9f3"
   },
   {
@@ -657,7 +628,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "homingo-hack-days-2026-11-a318"
   },
   {
@@ -685,7 +656,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "global-perceive-drawing-challenge-2026-11-74c6"
   },
   {
@@ -713,7 +684,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "gnome-tavern-hackathon-gno-land-2026-11-52e2"
   },
   {
@@ -741,7 +712,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "global-open-source-competition-elite-coders-wint-2026-11-0963"
   },
   {
@@ -769,7 +740,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hackrise-26-2026-11-9cbf"
   },
   {
@@ -797,7 +768,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "innovate-for-impact-2026-11-e6a8"
   },
   {
@@ -825,7 +796,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "stem-for-tomorrow-2026-11-fbef"
   },
   {
@@ -853,7 +824,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "305-codefest-edition-december-2026-305hackathons-2026-12-19e7"
   },
   {
@@ -881,7 +852,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "twilio-voice-ai-hackathon-2026-12-ec96"
   },
   {
@@ -909,7 +880,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "urbanforge-engineering-tomorrow-s-cities-2026-12-9b12"
   },
   {
@@ -937,7 +908,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "zyrelyx-global-ai-hackathon-2026-12-3ff7"
   },
   {
@@ -965,7 +936,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "dev-winter-of-creativity-2026-12-0e88"
   },
   {
@@ -993,7 +964,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "agentra-2k26-2026-12-d539"
   },
   {
@@ -1021,7 +992,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "frontier-26-2026-12-3db0"
   },
   {
@@ -1049,7 +1020,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "biodiscovery-exploring-the-science-of-life-2026-12-42bc"
   },
   {
@@ -1077,7 +1048,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "genomex-decoding-the-blueprint-of-life-2026-12-a6b0"
   },
   {
@@ -1105,7 +1076,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "neuroquest-exploring-the-science-of-the-mind-2026-12-bf73"
   },
   {
@@ -1138,7 +1109,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hackstead-winterfest-2026-12-0b02"
   },
   {
@@ -1195,7 +1166,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hack4service-acesshack-2026-12-1120"
   },
   {
@@ -1223,7 +1194,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "csai-research-winter-26-2026-12-cf2b"
   },
   {
@@ -1251,7 +1222,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "constructed-2026-2026-12-aaba"
   },
   {
@@ -1279,7 +1250,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hackthefashion-global-26-2026-12-be95"
   },
   {
@@ -1307,7 +1278,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ai-in-finance-investing-financial-decisions-2026-12-e6f5"
   },
   {
@@ -1336,7 +1307,8 @@
    "series": null,
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-16",
-   "id": "arioron-think-2026-2026-12-5892"
+   "id": "arioron-think-2026-2026-12-5892",
+   "stale": true
   },
   {
    "title": "Computational Science Challenge",
@@ -1363,7 +1335,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "computational-science-challenge-2026-12-be21"
   },
   {
@@ -1391,36 +1363,8 @@
    ],
    "series": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "future-materials-2026-12-4a31"
-  },
-  {
-   "title": "Meltdown Hacks",
-   "url": "https://meltdown-hacks.devpost.com/",
-   "start": "2026-12-10",
-   "end": "2026-12-16",
-   "all_day": true,
-   "precision": "day",
-   "location": "Online",
-   "tier": "online",
-   "online": true,
-   "kind": "hackathon",
-   "status": "confirmed",
-   "summary": "Beginner Friendly, Gaming, Open Ended · Prize: $CAD 0",
-   "audience": "open",
-   "sources": [
-    "devpost"
-   ],
-   "links": [
-    {
-     "source": "devpost",
-     "url": "https://meltdown-hacks.devpost.com/"
-    }
-   ],
-   "series": null,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
-   "id": "meltdown-hacks-2026-12-ebc1"
   },
   {
    "title": "Ryze Hacks 2026",
@@ -1434,7 +1378,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "Education, Beginner Friendly, Productivity · Prize: $ 3,260",
+   "summary": "Education, Beginner Friendly, Productivity · Prize: $ 0",
    "audience": "open",
    "sources": [
     "devpost"
@@ -1447,7 +1391,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ryze-hacks-2026-2026-12-4279"
   },
   {
@@ -1475,7 +1419,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "smart-infrastructure-2026-12-b159"
   },
   {
@@ -1503,7 +1447,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "stellar-hacks-full-orbit-2026-12-ebf9"
   },
   {
@@ -1531,7 +1475,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "neuroai-hackathon-2026-12-fe82"
   },
   {
@@ -1559,8 +1503,36 @@
    ],
    "series": null,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "syntax-hacks-2026-2026-12-1a42"
+  },
+  {
+   "title": "APEX Online AI Hackathon 2026",
+   "url": "https://dev.events/conferences/apex-online-ai-hackathon-2026-4nn2t-a",
+   "start": "2026-12-14T01:00",
+   "end": "2026-12-26T01:00",
+   "all_day": false,
+   "precision": "day",
+   "location": "",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Artificial Intelligence (AI) hackathon Online",
+   "audience": "open",
+   "sources": [
+    "page:dev.events hackathons"
+   ],
+   "links": [
+    {
+     "source": "page:dev.events hackathons",
+     "url": "https://dev.events/conferences/apex-online-ai-hackathon-2026-4nn2t-a"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "id": "apex-online-ai-hackathon-2026-2026-12-89e3"
   },
   {
    "title": "TechFiesta'27",
@@ -1616,8 +1588,36 @@
    ],
    "series": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ai-agentathon-2026-12-af94"
+  },
+  {
+   "title": "Bytex Open-Source Trading Engine Hackathon",
+   "url": "https://dev.events/conferences/bytex-open-source-trading-engine-hackathon-esg3j5p2",
+   "start": "2026-12-16T01:00",
+   "end": "2027-01-06T01:00",
+   "all_day": false,
+   "precision": "day",
+   "location": "",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Open Source hackathon Online",
+   "audience": "open",
+   "sources": [
+    "page:dev.events hackathons"
+   ],
+   "links": [
+    {
+     "source": "page:dev.events hackathons",
+     "url": "https://dev.events/conferences/bytex-open-source-trading-engine-hackathon-esg3j5p2"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "id": "bytex-open-source-trading-engine-hackathon-2026-12-d492"
   },
   {
    "title": "OVO Hack 48",
@@ -1644,36 +1644,8 @@
    ],
    "series": null,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ovo-hack-48-2026-12-cf29"
-  },
-  {
-   "title": "hack55",
-   "url": "https://hack55.devpost.com/",
-   "start": "2026-12-18",
-   "end": "2026-12-21",
-   "all_day": true,
-   "precision": "day",
-   "location": "Online",
-   "tier": "online",
-   "online": true,
-   "kind": "hackathon",
-   "status": "confirmed",
-   "summary": "Beginner Friendly, Social Good · Prize: $ 0",
-   "audience": "open",
-   "sources": [
-    "devpost"
-   ],
-   "links": [
-    {
-     "source": "devpost",
-     "url": "https://hack55.devpost.com/"
-    }
-   ],
-   "series": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
-   "id": "hack55-2026-12-6980"
   },
   {
    "title": "Product Fest 2026 | Software Mansion",
@@ -1700,7 +1672,7 @@
    ],
    "series": "swmansion",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "product-fest-2026-software-mansion-2026-12-57f0"
   },
   {
@@ -1728,7 +1700,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "codethecure-winter-hackathon-advancing-the-futur-2026-12-602c"
   },
   {
@@ -1756,7 +1728,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "cosmo-hacks-2026-2026-12-e34b"
   },
   {
@@ -1784,7 +1756,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "codex-for-gtm-engineering-hackathon-warsaw-2026-12-9177"
   },
   {
@@ -1812,7 +1784,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "cracklehacks-2026-12-47d9"
   },
   {
@@ -1840,7 +1812,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "forgehacks-december-2026-2026-12-32c3"
   },
   {
@@ -1868,7 +1840,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "global-fintech-innovation-challenge-2026-2026-12-5c96"
   },
   {
@@ -1883,7 +1855,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "Beginner Friendly, Machine Learning/AI, Open Ended · Prize: $ 19,600",
+   "summary": "Beginner Friendly, Machine Learning/AI, Open Ended · Prize: $ 20,540",
    "audience": "open",
    "sources": [
     "devpost"
@@ -1896,7 +1868,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "checkpoint-x-lineage-unfinished-business-2026-12-33e3"
   },
   {
@@ -1924,7 +1896,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "larpathon-2026-12-081a"
   },
   {
@@ -1952,7 +1924,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "12-days-of-ai-2026-12-8d90"
   },
   {
@@ -1986,7 +1958,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "more": 5,
    "id": "nighthack-wpadnij-razem-z-nami-ciac-lutowac-i-ko-2026-12-65f5"
   },
@@ -2015,7 +1987,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "evensonarisnord-2026-12-b0a5"
   },
   {
@@ -2043,7 +2015,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "janhacks-2027-2027-01-2790"
   },
   {
@@ -2071,7 +2043,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "machine-age-2027-01-e28a"
   },
   {
@@ -2099,7 +2071,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "morocco-dev-challenge-2027-2027-01-6ae8"
   },
   {
@@ -2127,7 +2099,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "steel-city-codes-healthcare-hackathon-2027-01-5034"
   },
   {
@@ -2155,7 +2127,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "frostbyte-2027-01-663d"
   },
   {
@@ -2183,7 +2155,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "csaic-hack-ai-thon-2027-01-e689"
   },
   {
@@ -2211,7 +2183,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "lyfehacks-2027-2027-01-dc79"
   },
   {
@@ -2226,7 +2198,7 @@
    "online": true,
    "kind": "hackathon",
    "status": "confirmed",
-   "summary": "Gaming, Machine Learning/AI, Social Good · Prize: $ 15,560",
+   "summary": "Gaming, Machine Learning/AI, Social Good · Prize: $ 16,393",
    "audience": "open",
    "sources": [
     "devpost"
@@ -2239,7 +2211,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "checkpoint-1-games-for-good-2027-01-99e1"
   },
   {
@@ -2267,7 +2239,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "callin-io-hackathon-1-2027-01-85e6"
   },
   {
@@ -2295,7 +2267,7 @@
    ],
    "series": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "students-in-ai-build-challenge-2027-01-4da2"
   },
   {
@@ -2324,7 +2296,8 @@
    "series": null,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "id": "sycora-ai-hackathon-2027-01-ca6b"
+   "id": "sycora-ai-hackathon-2027-01-ca6b",
+   "stale": true
   },
   {
    "title": "Women in Data 2026",
@@ -2351,7 +2324,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "women-in-data-2026-2027-01-01be"
   },
   {
@@ -2379,7 +2352,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "sunnyhacks-jan-2027-2027-01-2b88"
   },
   {
@@ -2407,7 +2380,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "gnec-hackathon-2027-winter-compete-for-un-affili-2027-01-1598"
   },
   {
@@ -2435,8 +2408,36 @@
    ],
    "series": null,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "launchly-project-sprint-2027-01-1555"
+  },
+  {
+   "title": "hack55",
+   "url": "https://hack55.devpost.com/",
+   "start": "2027-01-29",
+   "end": "2027-02-01",
+   "all_day": true,
+   "precision": "day",
+   "location": "Online",
+   "tier": "online",
+   "online": true,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Beginner Friendly, Social Good · Prize: $ 0",
+   "audience": "open",
+   "sources": [
+    "devpost"
+   ],
+   "links": [
+    {
+     "source": "devpost",
+     "url": "https://hack55.devpost.com/"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-17",
+   "id": "hack55-2027-01-6980"
   },
   {
    "title": "HackTitan",
@@ -2463,7 +2464,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "hacktitan-2027-02-83ba"
   },
   {
@@ -2491,7 +2492,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "burhacks-ai-for-the-little-things-2027-02-fad6"
   },
   {
@@ -2519,7 +2520,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "ai-for-human-impact-2027-02-2a42"
   },
   {
@@ -2547,7 +2548,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "mega-hackathon-2027-2027-02-4e59"
   },
   {
@@ -2604,7 +2605,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "wics-hackathon-2027-02-7b84"
   },
   {
@@ -2632,7 +2633,7 @@
    ],
    "series": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "build-beyond-hackathon-2027-03-84d1"
   },
   {
@@ -2660,7 +2661,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "keanuhackthis-2027-2027-04-98ce"
   },
   {
@@ -2688,7 +2689,7 @@
    ],
    "series": null,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "knightlytics-2027-04-77f6"
   },
   {
@@ -2716,8 +2717,36 @@
    ],
    "series": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "id": "checkpoint-2-build-it-better-2027-07-2490"
+  },
+  {
+   "title": "Oh My Hack 2027",
+   "url": "https://dev.events/conferences/oh-my-hack-2027-bupllv-p",
+   "start": "2027-11-30T01:00",
+   "end": "2027-11-30T01:00",
+   "all_day": false,
+   "precision": "day",
+   "location": "Warsaw, Poland",
+   "tier": "poland",
+   "online": false,
+   "kind": "hackathon",
+   "status": "confirmed",
+   "summary": "Cybersecurity / InfoSec conference in Warsaw, Poland",
+   "audience": "open",
+   "sources": [
+    "page:dev.events PL"
+   ],
+   "links": [
+    {
+     "source": "page:dev.events PL",
+     "url": "https://dev.events/conferences/oh-my-hack-2027-bupllv-p"
+    }
+   ],
+   "series": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "id": "oh-my-hack-2027-2027-11-c615"
   },
   {
    "title": "BITEhack (BEST AGH)",
@@ -2743,8 +2772,8 @@
    ],
    "series": "bitehack",
    "id": "bitehack-best-agh-2026-12-8b55",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2771,8 +2800,8 @@
    ],
    "series": "hacknation",
    "id": "hacknation-ministry-of-digital-affairs-2026-12-ce73",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2799,8 +2828,8 @@
    ],
    "series": "ggj",
    "id": "global-game-jam-krakow-sites-2027-01-14af",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2827,8 +2856,8 @@
    ],
    "series": "eudis",
    "id": "eudis-defence-hackathon-kpt-2027-03-7be1",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2855,8 +2884,8 @@
    ],
    "series": "ensembleai",
    "id": "ensembleai-hackathon-2027-03-563a",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2883,8 +2912,8 @@
    ],
    "series": "hack4krak",
    "id": "hack4krak-ctf-2027-03-7305",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2911,8 +2940,8 @@
    ],
    "series": "gbs-hackathon",
    "id": "hackathon-gbs-uniwersytet-ekonomiczny-2027-03-fde1",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2939,8 +2968,8 @@
    ],
    "series": "cassini",
    "id": "cassini-hackathon-poland-2027-04-32f7",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2967,8 +2996,8 @@
    ],
    "series": "hacknarok",
    "id": "hacknarok-eestec-agh-2027-04-4885",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -2995,8 +3024,8 @@
    ],
    "series": "fpga",
    "id": "nokia-fpga-hackathon-2027-04-6e47",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -3023,8 +3052,8 @@
    ],
    "series": "hackathon-malopolska",
    "id": "hackathon-dla-malopolski-2027-05-b09e",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -3051,8 +3080,8 @@
    ],
    "series": "kosciuszkon",
    "id": "kosciuszkon-politechnika-krakowska-2027-05-c84f",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   },
   {
@@ -3079,8 +3108,8 @@
    ],
    "series": "here-krakow",
    "id": "here-krakow-hackathon-agh-2027-06-524c",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
    "all_day": true
   }
  ]
